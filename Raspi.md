@@ -9,11 +9,11 @@ Tulemus: RASPBERRY Pi4 peale sai paigaldatud enda konfiguratsiooniga operatsioon
 Kirjeldus: SSH client masina peale paigaldati Termius ja läbi selle loodi SSH ühendus "Raspberry Pi4'ga"
 <br>
 Tulemus: Raspberry Pi4'le sai ligi läbi SSH kaudu ja saab jooksutada terminale käske
-## 3. Lsblk Ülesanne 1
+## 3. Lsblk (Ülesanne 1)
 Kirjeldus: Kasutati käsku "lsblk", et leida kõik partitsioonid
 <br>
 Tulemus: <img width="440" height="133" alt="Kuvatõmmis 2026-03-13 121235" src="https://github.com/user-attachments/assets/99dd6086-61d1-4921-b493-8ac5b32277c7" />
-## 4. Pingimine Ülesanne 2
+## 4. Pingimine (Ülesanne 2)
 Kirjeldus: Loodi pingimise käsk millel oleks 3 erinevat käsku ühes
 <br>
 Tulemus: <img width="818" height="360" alt="Kuvatõmmis 2026-03-13 122610" src="https://github.com/user-attachments/assets/067b9e14-3eef-4937-b050-f3ad32de178c" />
@@ -25,10 +25,15 @@ Tulemus:
 <br>
 <img width="471" height="730" alt="Kuvatõmmis 2026-03-13 130055" src="https://github.com/user-attachments/assets/11ffc2cb-cdc7-4ce9-b8c1-e2ab1a7ddcc3" />
 <img width="538" height="220" alt="Kuvatõmmis 2026-03-13 130327" src="https://github.com/user-attachments/assets/e7ff21f4-8dc3-4cec-979d-7ad55bdab9ec" />
-## 6.
-Kirjeldus:
+## 6. Dektektiiv (Ülesanne 4)
+Kirjeldus: Kasutati grep, et leida kõik käsud mis sisaldab sõna "sudo". Siis sorteeriti nummerduse järgi ära, et teada millal neid sisestati, ja lõppuks salvestati faili "andre_ylesanne04.txt"
 <br>
 Tulemus:
+<img width="1594" height="972" alt="Kuvatõmmis 2026-03-13 135506" src="https://github.com/user-attachments/assets/d6420152-f1ba-41ed-91d7-84caccd2352f"/>
+<br>
+<img width="771" height="286" alt="image" src="https://github.com/user-attachments/assets/a05c7e45-e9fe-446b-a258-1b56694e5931" />
+<br>
+
 ## x.
 Kirjeldus:
 <br>
