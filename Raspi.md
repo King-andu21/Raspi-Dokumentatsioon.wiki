@@ -42,10 +42,20 @@ Tulemus:
 <img width="1193" height="164" alt="image" src="https://github.com/user-attachments/assets/efa5ae87-1cb4-45d0-9a19-9aa807d8515b" />
 
 ## 8. Kasutajad on Grupis (Ülesanne 6)
-Kirjeldus:
-<br>
+Kirjeldus: Tehti kataloog nimega oigused ja siis salvestati sinna kasutaja kes praegu on sessioonis faili nimega "oluline_fail.txt". eemaldati "other" õigused. Siis eemaldati omaniku, ehk selle kasutaja õigused, teksti faililt ja faili ei saanud enam kasutaja kuvada. Siis määrati faili õiguseks rw- r-- --- ja kausta õiguseks rwx rwx ---. Lõpuks määrati kaustale kõik õigused rwx rwx rwx.
+<br> 
 Tulemus:
 ## x.
+<img width="750" height="44" alt="image" src="https://github.com/user-attachments/assets/d3f11196-171e-4f3c-9e95-207e1f8a4b86" />
+<img width="560" height="110" alt="image" src="https://github.com/user-attachments/assets/71c427fa-6154-4b36-8a78-c70dbe458e6a" />
+<img width="961" height="747" alt="image" src="https://github.com/user-attachments/assets/b6f7469c-fb84-4e94-99ce-83d1c02b9172" />
+<img width="969" height="743" alt="image" src="https://github.com/user-attachments/assets/3c9c6b9a-1f05-451d-b4b7-a86db23cfd20" />
+<img width="430" height="21" alt="image" src="https://github.com/user-attachments/assets/94daa865-2dba-4719-a8b3-639831d860b6" />
+<img width="497" height="21" alt="image" src="https://github.com/user-attachments/assets/aa77ec60-998b-4cfc-a6b8-e71f281ad2ba" />
+<img width="437" height="16" alt="image" src="https://github.com/user-attachments/assets/9dcf700e-e54e-4218-a155-f53dace3b019" />
+
+
+
 Kirjeldus:
 <br>
 Tulemus:
