@@ -34,14 +34,14 @@ Tulemus:
 <img width="771" height="286" alt="image" src="https://github.com/user-attachments/assets/a05c7e45-e9fe-446b-a258-1b56694e5931" />
 <br>
 
-## 7. Kasutajad on Grupis
-Kirjeldus:
+## 7. Kasutajad on Grupis (Ülesanne 5)
+Kirjeldus: Tehti 3 kasutajat nimedega: user1,user2,user3. Siis tehti grupp nimega harjutus5 ja nimetati ümber "harj5" ning lisati eelnevalt loodud kasutajad sinna.
 <br>
 Tulemus:
 <img width="257" height="92" alt="Kuvatõmmis 2026-03-13 141156" src="https://github.com/user-attachments/assets/d931bbf1-1a65-4b58-bdc5-d95e875944de" />
 <img width="1193" height="164" alt="image" src="https://github.com/user-attachments/assets/efa5ae87-1cb4-45d0-9a19-9aa807d8515b" />
 
-## x.
+## 8. Kasutajad on Grupis (Ülesanne 6)
 Kirjeldus:
 <br>
 Tulemus:
