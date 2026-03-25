@@ -54,6 +54,26 @@ Tulemus:
 <img width="437" height="16" alt="image" src="https://github.com/user-attachments/assets/9dcf700e-e54e-4218-a155-f53dace3b019" />
 
 
+## 9. (Ülesanne 7) [those who sow]
+Kirjeldus: Salvestasime wlan0 konfiguratsiooni wlan.txt faili. tegime kataloogi Downloads ja lisasime sinna wlan.txt ja wlan.jpg.
+<br>
+Tulemus:
+## 10. (Ülesanne 8)
+Kirjeldus:
+<br>
+Tulemus:
+## x.
+Kirjeldus:
+<br>
+Tulemus:
+## x.
+Kirjeldus:
+<br>
+Tulemus:
+## x.
+Kirjeldus:
+<br>
+Tulemus:
 ## x.
 Kirjeldus:
 <br>
